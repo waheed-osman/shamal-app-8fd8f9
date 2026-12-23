@@ -3,6 +3,9 @@ import 'package:flutter/material.dart';
 /// الهوية البصرية لهذا التطبيق (مولَّدة من مصنع التطبيقات). الألوان تُقرأ من الثيم فقط.
 /// Mood: warm spiritual daily emerald gold
 class AppTheme {
+  static const Color primaryColor = Color(0xFF6200EE);
+  static const Color secondaryColor = Color(0xFF03DAC6);
+  static const Color accentColor = Color(0xFFFFD700);
   AppTheme._();
 
   static const double cardRadius = 24;

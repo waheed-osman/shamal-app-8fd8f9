@@ -15,7 +15,7 @@ class SettingsScreen extends StatelessWidget {
         title: const Text('الإعدادات والمدن'),
       ),
       body: ListView(
-        padding: const EdgeInsets.all(AppTheme.pagePadding),
+        padding: EdgeInsets.all(AppTheme.pagePadding),
         children: [
           const Text(
             'تفضيلات المدينة لمواقيت الصلاة',
